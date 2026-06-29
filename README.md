@@ -13,7 +13,7 @@ This portfolio serves as a central hub for my work, showcasing my transition fro
 * **AI/ML Frameworks:** PyTorch, TensorFlow, scikit-learn, OpenCV
 * **Advanced Architectures:** LLM Agents & Orchestration, Vision Transformers (PCViT), Concept Bottleneck Models, Fine-Tuned SLMs
 * **Production & Engineering:** RAG pipelines, Vector DBs (FAISS), FastAPI, LangChain, ETL Data Pipelines
-* **Algorithms:** Data Structures & Algorithms (Specialist @ Codeforces, 3★ @ CodeChef, 700+ LeetCode)
+* **Algorithms:** Data Structures & Algorithms (Specialist @ Codeforces, 3★ @ CodeChef, 800+ Problems Solved Across Platforms)
 
 ## 🧠 Featured AI Systems Highlighted
 * **Spectra-Sense**: PCViT Coal-Gangue Classifier for Real-World Mining
