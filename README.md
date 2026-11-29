@@ -1,4 +1,4 @@
-# 👨‍💻 Amit Kumar | Portfolio
+# Spectra-Sense: PCViT coal-gangue classification with a deployed decision-support dashboard
 
 [![Live Website](https://img.shields.io/badge/Live-Website-22d3ee?style=for-the-badge&logo=vercel)](https://amit20kr.github.io/portfolio/)
 

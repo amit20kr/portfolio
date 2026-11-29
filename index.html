@@ -578,25 +578,31 @@
         <!-- PROJECT 1: SPECTRA-SENSE -->
         <div class="project-card featured fade-in">
             <div style="position: absolute; top: 16px; right: 16px; display: flex; gap: 8px;">
-                <span class="badge badge-research" style="position: static;">Real-World Mining Solution</span>
-                <span class="badge badge-hot" style="position: static;">B.Tech Final Year Project</span>
+                <span class="badge badge-research" style="position: static;">Deployed Decision-Support Tool</span>
             </div>
             <div class="project-icon">⛏️</div>
-            <h3 class="project-title" style="margin-bottom: 2px;">Spectra-Sense: PCViT Coal-Gangue Classifier</h3>
-            <div style="font-size: 0.8rem; font-weight: 500; color: var(--muted-light); margin-bottom: 12px; font-family: 'JetBrains Mono', monospace;">Jan 2026 – Apr 2026</div>
-            <p class="project-desc">A production-ready solution addressing a critical mining industry challenge: automated ore sorting. This real-time material classification engine combines NIR spectroscopy with a Pyramid Convolutional Vision Transformer (PCViT) to accurately classify 24 distinct coal and rock types in real-world mining environments.</p>
+            <h3 class="project-title" style="margin-bottom: 2px;">Spectra-Sense: PCViT Coal-Gangue Classification</h3>
+            <div style="font-size: 0.8rem; font-weight: 500; color: var(--muted-light); margin-bottom: 12px; font-family: 'JetBrains Mono', monospace;">Jan 2026 – Nov 2026</div>
+            <p class="project-desc">Classifies 24 coal and rock types from near-infrared spectra (1000–2500 nm) to support coal-gangue separation. A 903K-parameter Pre-Convolutional Vision Transformer (PCViT) reaches 95.72% accuracy on 1,566 held-out laboratory scans, against 85.9% for the best classical baseline. A fail-closed ACCEPT / REVIEW / REJECT decision layer sends uncertain or unvalidated input to manual review. Validated on a laboratory library; field trials are future work.</p>
+            <ul class="project-bullets" style="margin-bottom: 20px; padding-left: 20px;">
+                <li>Fail-closed decision layer: on simulated few-scan sensor windows, auto-accepted partly-rock windows dropped from 78% to 0.6% or less; 0 of 821 rock scans auto-accepted on single scans.</li>
+                <li>Verification: 123 automated tests, mutation checks of four safety rules (each caught by a failing test), and an adversarial audit (42 findings, 17 critical) with critical fixes re-verified.</li>
+                <li>Deployment: FastAPI backend (Render) and Streamlit dashboard (Streamlit Cloud); chunked processing of 418-scan files; model weights on Hugging Face, SHA-256 verified at load.</li>
+            </ul>
             <div class="tech-pills">
-                <span class="pill">Pyramid ViT</span>
                 <span class="pill">PyTorch</span>
+                <span class="pill">Vision Transformer (PCViT)</span>
+                <span class="pill">NIR Spectroscopy</span>
                 <span class="pill">FastAPI</span>
                 <span class="pill">Streamlit</span>
-                <span class="pill">NIR Spectroscopy</span>
+                <span class="pill">Hugging Face</span>
+                <span class="pill">pytest</span>
             </div>
             <div class="metrics-tag">
-                ↳ Metrics: >95% Accuracy | <20ms CPU Inference | 903K Params
+                95.72% test accuracy (24 classes) | 820/821 gangue scans caught | 903K params | 123 tests
             </div>
-            <div class="project-links">
-                <a href="https://github.com/amit20kr/coalrock-classifier" target="_blank" rel="noopener noreferrer" class="p-link">↗ GitHub Repo</a>
+            <div class="project-links" style="flex-wrap: wrap;">
+                <a href="https://github.com/amit20kr/coalrock-classifier2" target="_blank" rel="noopener noreferrer" class="p-link">↗ GitHub</a>
             </div>
         </div>
 
