@@ -250,7 +250,7 @@
         /* ─── PROJECTS ────────────────────────────────────────── */
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
             gap: 24px;
         }
         .project-card {
@@ -555,7 +555,7 @@
         </div>
 
         <p class="hero-desc">
-            I build machine learning systems for real-world problems — from NIR spectroscopy-based mineral classification using Vision Transformers to explainable edge AI and production-grade data pipelines. Strong foundation in C++ and algorithms.
+            I build machine learning systems for real-world problems — from NIR spectroscopy-based mineral classification using Vision Transformers to explainable edge AI and data pipelines. Strong foundation in C++ and algorithms.
         </p>
 
         <div class="hero-ctas">
@@ -603,6 +603,7 @@
             </div>
             <div class="project-links" style="flex-wrap: wrap;">
                 <a href="https://github.com/amit20kr/coalrock-classifier2" target="_blank" rel="noopener noreferrer" class="p-link">↗ GitHub</a>
+                <a href="https://huggingface.co/amit2-0kr/spectra-sense" target="_blank" rel="noopener noreferrer" class="p-link">↗ Model Weights</a>
             </div>
         </div>
 
@@ -615,7 +616,7 @@
             <div class="project-icon">🧠</div>
             <h3 class="project-title" style="margin-bottom: 2px;">J.A.R.V.I.S: Multimodal AI Hub</h3>
             <div style="font-size: 0.8rem; font-weight: 500; color: var(--muted-light); margin-bottom: 12px; font-family: 'JetBrains Mono', monospace;">Early 2026 – Active Development</div>
-            <p class="project-desc">Engineered a locally-hosted, multimodal AI assistant featuring a custom tri-modal routing engine (Llama 3.1 8B classifier). Orchestrates RAG memory via FAISS, real-time web search, and computer vision (Llama 4 Scout) through a high-performance FastAPI and LangChain backend.</p>
+            <p class="project-desc">Built a multimodal assistant with a locally run FastAPI server and FAISS memory. It routes requests across chat, web search, and image analysis, and uses the Groq API for language and vision inference.</p>
             <div class="tech-pills">
                 <span class="pill">LangChain</span>
                 <span class="pill">FAISS (RAG)</span>
@@ -661,7 +662,7 @@
             <div class="project-icon">📈</div>
             <h3 class="project-title" style="margin-bottom: 2px;">Bluestock MF Analytics Capstone</h3>
             <div style="font-size: 0.8rem; font-weight: 500; color: var(--muted-light); margin-bottom: 12px; font-family: 'JetBrains Mono', monospace;">Mid 2026</div>
-            <p class="project-desc">Engineered a scalable, production-grade ETL data pipeline to ingest, clean, and cross-validate financial datasets. Implemented robust REST API integrations with strict rate-limiting and exponential backoff retry handlers to ensure high availability and data integrity.</p>
+            <p class="project-desc">Engineered an ETL data pipeline to ingest, clean, and cross-validate financial datasets. Implemented robust REST API integrations with strict rate-limiting and exponential backoff retry handlers to ensure high availability and data integrity.</p>
             <div class="tech-pills">
                 <span class="pill">Python 3.12</span>
                 <span class="pill">Pandas</span>
@@ -670,7 +671,7 @@
                 <span class="pill">Data Quality ETL</span>
             </div>
             <div class="metrics-tag">
-                ↳ Metrics: 100% Data Consistency | Scalable Schema Verification
+                ↳ Validation: Schema Verification
             </div>
             <div class="project-links">
                 <a href="https://github.com/amit20kr/bluestock-mf-capstone" target="_blank" rel="noopener noreferrer" class="p-link">🔒 Request Access</a>
@@ -705,12 +706,10 @@
         <div class="project-card fade-in" style="grid-column: 1 / -1;">
             <div style="position: absolute; top: 16px; right: 16px; display: flex; gap: 8px;">
                 <span class="badge badge-hackathon" style="position: static;">Hackathon Finalist</span>
-                <span class="badge badge-hot" style="position: static;">Production LLM</span>
             </div>
             <div class="project-icon">💬🤖</div>
             <h3 class="project-title" style="margin-bottom: 2px;">FOXO &amp; LLM Food-Disease Chatbot</h3>
             <div style="font-size: 0.8rem; font-weight: 500; color: var(--muted-light); margin-bottom: 6px; font-family: 'JetBrains Mono', monospace;">Sep 2025 – Oct 2025</div>
-            <div style="font-size: 0.9rem; font-weight: 500; color: var(--accent-light); margin-bottom: 12px;">From Hackathon Finalist to Production LLM</div>
             
             <p class="project-desc" style="margin-bottom: 14px;">Two complementary approaches to an important problem: translating generic healthcare data into actionable, patient-understandable dietary advice. The progression demonstrates both rapid shipping speed and deep ML maturity.</p>
             
@@ -954,7 +953,7 @@
     const lines = [
         { type: 'cmd',  text: 'python profile.py --introduce' },
         { type: 'out',  text: '→  AI/ML Engineer @ IIT (BHU) Varanasi, 4th Year' },
-        { type: 'out',  text: '→  PCViT Transformers · Concept Bottlenecks · Clean Data ETL · DSA' },
+        { type: 'out',  text: '→  PCViT · Concept Bottlenecks · Clean Data ETL · DSA' },
         { type: 'cmd',  text: 'echo $AVAILABILITY' },
         { type: 'out',  text: '→  Open to SDE / MLE internships & full-time roles in 2027' },
     ];

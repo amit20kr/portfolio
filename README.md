@@ -6,7 +6,7 @@ Personal portfolio website for **Amit Kumar**, an AI/ML Engineer, Researcher, an
 
 ## 🚀 Overview
 
-This portfolio serves as a central hub for my work, showcasing my transition from algorithmic problem solving to production-grade Machine Learning and AI engineering. It is designed to highlight systems that solve real-world problems using state-of-the-art AI.
+This portfolio serves as a central hub for my work, showcasing my transition from algorithmic problem solving to applied machine learning and AI engineering. It is designed to highlight systems that solve real-world problems using state-of-the-art AI.
 
 ### 🛠️ Technical Arsenal (2026-27 Core Skills)
 * **Languages:** Python (3.12), C++, SQL
@@ -16,7 +16,7 @@ This portfolio serves as a central hub for my work, showcasing my transition fro
 * **Algorithms:** Data Structures & Algorithms (Specialist @ Codeforces, 3★ @ CodeChef, 800+ Problems Solved Across Platforms)
 
 ## 🧠 Featured AI Systems Highlighted
-* **Spectra-Sense**: PCViT Coal-Gangue Classifier for Real-World Mining
+* **Spectra-Sense**: PCViT coal-gangue classification from near-infrared spectra, validated on a laboratory library
 * **J.A.R.V.I.S**: Multimodal AI Agent Hub & RAG System
 * **AgriVision CBM**: Edge AI Explainable Plant Diagnostics
 * **FOXO & LLM Food-Disease**: Hackathon MVP to Fine-tuned SLM
